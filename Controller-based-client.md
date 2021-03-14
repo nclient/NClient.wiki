@@ -50,13 +50,13 @@ public void PostAsync(WeatherForecast forecast) { ... }
 [HttpPost]
 public void Post([FromHeader] WeatherForecast forecast) { ... } // => NotSupportedNClientException
 ```
-#### Dictionaries of non standard types:
+#### Dictionaries of non standard types in query:
 ```
-[HttpPost]
-public void Post(Dictionary<int, WeatherForecast> forecasts) { ... } // => NotSupportedNClientException
+[HttpGet]
+public void Get([FromQuery] Dictionary<int, WeatherForecast> forecasts) { ... } // => NotSupportedNClientException
 ```
-#### Arrays of non standard types:
+#### Arrays of non standard types in query:
 ```
-[HttpPost]
-public void Post(WeatherForecast[] forecasts) { ... } // => NotSupportedNClientException
+[HttpGet]
+public void Get([FromQuery] WeatherForecast[] forecasts) { ... } // => NotSupportedNClientException
 ```
