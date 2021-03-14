@@ -5,6 +5,7 @@
 [**Controller-based client**](https://github.com/nclient/NClient/wiki/Controller-based-client)  
 [**Interface-based client**](https://github.com/nclient/NClient/wiki/Interface-based-client)   
 #### Features
+[**Asynchronous calls**](https://github.com/nclient/NClient/wiki/Asynchronous-calls)  
 [**Http response**](https://github.com/nclient/NClient/wiki/Http-response)  
 [**Resilience**](https://github.com/nclient/NClient/wiki/Resilience)  
 [**Logging**](https://github.com/nclient/NClient/wiki/Logging)  
