@@ -1,6 +1,6 @@
 #### Main
 [**Home**](https://github.com/nclient/NClient/wiki)  
-[**Getting started**](https://github.com/nclient/NClient/wiki)
+[**Getting started**](https://github.com/nclient/NClient/blob/main/README.md)
 #### Clients
 [**Controller-based client**](https://github.com/nclient/NClient/wiki/Controller-based-client)  
 [**Interface-based client**](https://github.com/nclient/NClient/wiki/Interface-based-client)  
