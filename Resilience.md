@@ -1,4 +1,4 @@
-You can make your client resilient to failures. To do this, you need to specify `ResilienceProvider`using `WithResiliencePolicy` method when creating the client. By default, the provider that contains [Polly](https://github.com/App-vNext/Polly) library is used. So, you can create a policy using Polly library:
+You can make your client resilient to failures. To do this, you need to specify resilience provider using `WithResiliencePolicy` method when creating the client. By default, the provider that contains [Polly](https://github.com/App-vNext/Polly) library is used. So, you can create a policy using Polly library:
 ```
 // Polly policy:
 IAsyncPolicy policy = Policy
