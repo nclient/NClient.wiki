@@ -9,7 +9,7 @@
 [**Resilience**](https://github.com/nclient/NClient/wiki/Resilience)  
 [**Logging**](https://github.com/nclient/NClient/wiki/Logging)  
 #### Providers
-[**HttpClientProvider**](https://github.com/nclient/NClient/wiki/HttpClient)  
-[**ResilienceProvider**](https://github.com/nclient/NClient/wiki/Resilience)  
+[**HttpClientProvider**](https://github.com/nclient/NClient/wiki/HttpClientProvider)  
+[**ResilienceProvider**](https://github.com/nclient/NClient/wiki/ResilienceProvider)  
 #### Extensions
 [**Dependency injection**](https://github.com/nclient/NClient/wiki/Dependency-injection)
