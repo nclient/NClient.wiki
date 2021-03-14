@@ -15,5 +15,6 @@ IProductServiceClient client = new ClientProvider()
     .WithoutResiliencePolicy()
     .Build();
 
-HttpResponse<Product> response = await client.AsHttp().GetHttpResponse(productClient => productClient.GetAsync(id: 1));
+HttpResponse<Product> response = await client.AsHttp()
+    .GetHttpResponse(productClient => productClient.GetAsync(id: 1));
 ```
