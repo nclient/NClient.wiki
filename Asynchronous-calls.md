@@ -1,4 +1,4 @@
-NClient can work both synchronously and asynchronously. To execute a request to the service asynchronously, it is enough to specify the returned type as `Task` or `Task<>`:
+NClient can work both synchronously and asynchronously. To execute a request to the service asynchronously, you should specify the returned type as `Task` or `Task<>`:
 ```
 [Api]
 public interface IProductServiceClient : INClient
