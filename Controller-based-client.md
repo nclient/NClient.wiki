@@ -13,7 +13,8 @@ public class WeatherForecastController : ControllerBase
         new WeatherForecast(date: date, temperatureC: -25);
 }
 ```
-> :exclamation: Please note that the interface must inherit from `INClient` interface. 
+> :exclamation: Please note that the interface must inherit from `INClient` interface.  
+ 
 Now that you have a controller and an interface for the client, you can create a client:
 ```
 IWeatherForecastClient client = new AspNetClientProvider()
