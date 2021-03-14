@@ -3,7 +3,7 @@ You can make your client resilient to failures. To do this, you need to specify 
 // Polly policy:
 IAsyncPolicy policy = Policy
     .Handle<Exception>()
-    .WaitAndRetryAsync(3, retryAttempt => TimeSpan.FromMilliseconds(Math.Pow(2, retryAttempt)));
+    .WaitAndRetryAsync(maxRetryAttempts: 3, retryAttempt => TimeSpan.FromMilliseconds(Math.Pow(2, retryAttempt)));
 
 IProductServiceClient client = new ClientProvider()
     .Use<IProductServiceClient>(host: new Uri("http://localhost:8080"))
