@@ -11,4 +11,4 @@ IProductServiceClient client = new ClientProvider()
     .WithResiliencePolicy(policy)
     .Build();
 ```
-But you can implement your provider (`IResiliencePolicyProvider`) and use it by passing it to `WithResiliencePolicy` method.
+But you can create your own implementation of `IResiliencePolicyProvider` and pass it to `WithResiliencePolicy` method.
