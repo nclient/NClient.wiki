@@ -18,7 +18,7 @@ IProductServiceClient client = new AspNetClientProvider()
     .Build();
 ```
 ### NClient.InterfaceProxy.Attributes
-They are very similar to attributes for ASP.NET controllers. Below is a table with the existing attributes and their equivalents in the framework.
+They are very similar to attributes for ASP.NET controllers. Below there is a table with the existing attributes and their equivalents in ASP.NET.
 | NClient.InterfaceProxy.Attributes | Microsoft.AspNetCore.Mvc |
 | --------------------------------- | ------------------------ |
 | ApiAttribute | ApiControllerAttribute + RouteAttribute |
