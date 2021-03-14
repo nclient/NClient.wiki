@@ -1,4 +1,4 @@
-By default, NClient uses [RestSharp](https://github.com/restsharp/RestSharp) client. If you want to use your another one - implement your own `IHttpClientProvider` and pass it to `SetHttpClientProvider` method:
+By default, NClient uses [RestSharp](https://github.com/restsharp/RestSharp) client. If you want to use another one - implement your own `IHttpClientProvider` and pass it to `SetHttpClientProvider` method:
 ```
 public class MyHttpClientProvider : IHttpClientProvider
 {
