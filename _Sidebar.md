@@ -5,8 +5,8 @@
 [**Controller-based client**](https://github.com/nclient/NClient/wiki/Controller-based-client)  
 [**Interface-based client**](https://github.com/nclient/NClient/wiki/Interface-based-client)   
 #### Features
-[**Http response**](https://github.com/nclient/NClient/wiki/Http-response)
-[**Resilience**](https://github.com/nclient/NClient/wiki/Resilience)
+[**Http response**](https://github.com/nclient/NClient/wiki/Http-response)  
+[**Resilience**](https://github.com/nclient/NClient/wiki/Resilience)  
 [**Logging**](https://github.com/nclient/NClient/wiki/Logging)  
 #### Providers
 [**HttpClientProvider**](https://github.com/nclient/NClient/wiki/HttpClient)  
