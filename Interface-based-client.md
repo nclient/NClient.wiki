@@ -1,4 +1,4 @@
-NClient allows you to create clients not only for ASP.NET. You can also access non ASP.NET services. To do this, you need to create an interface and additionally declare it with attributes from `NClient.InterfaceProxy.Attributes`:
+NClient allows you to create clients not only for ASP.NET, but also non ASP.NET services. To do this, you need to create an interface and additionally declare it with attributes from `NClient.InterfaceProxy.Attributes`:
 ```
 [Api(template: "api")]
 public interface IProductServiceClient : INClient
