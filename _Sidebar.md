@@ -16,7 +16,7 @@
   - [Logging](Logging)
 - Tips
   - [Specifics of using SystemHttpTransport](Specifics-of-using-SystemHttpTransport)
-  - [Return HTTP response status code](Return-HTTP-response-status-code)
+  - [Return HTTP status code](Return-HTTP-status-code)
   - [File upload/download](File-upload-download)
 - Extensions
   - [Dependency injection](Dependency-injection)
