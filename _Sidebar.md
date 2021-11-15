@@ -1,6 +1,5 @@
 ## Table of Contents
 - [Features](#features)
-  - [Creating](#features-creating)
   - [Annotation](#features-annotation)
   - [Routing](#features-routing)
   - [Asynchronously calls](#features-async)
