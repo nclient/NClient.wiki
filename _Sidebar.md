@@ -1,6 +1,6 @@
 ## Table of Contents
-- [Features](#features)
-  - [Annotation](#features-annotation)
+- Features
+  - [Annotation](Annotation)
   - [Routing](#features-routing)
   - [Asynchronously calls](#features-async)
   - [HTTP response](#features-response)
@@ -13,11 +13,11 @@
   - [Response mapping](#features-mapping)
   - [Handling](#features-handling)
   - [Logging](#features-logging)
-- [Tips](#tips)
+- Tips
   - [Specifics of using SystemHttpTransport](#tips-system-httpclient)
   - [Return HTTP response status code](#tips-status-code)
   - [File upload/download](#tips-files)
-- [Extensions](#extensions)
+- Extensions
   - [Dependency injection](#features-di)
-- [Providers](#providers)
-- [NuGet Packages](#nuget)
+- Providers
+- NuGet Packages
