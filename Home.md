@@ -1,6 +1,6 @@
 There are several ways to create a client, so you can choose the most suitable one.
 
-#### NClientGallery
+## NClientGallery
 The `NClientGallery` class contains already configured clients and factories. There are two types of gallery usage:
 Static option:
 ```C#
@@ -54,7 +54,7 @@ Methods starting with `Using...` are required, you will not be able to skip them
 After all the required settings are set, the optional methods will become available.
 Optional methods start with `With...`.
 
-#### Without NClientGallery
+## Without NClientGallery
 You can create builders for clients without a gallery, there is a set of classes for this: `NClientRestBuilder` (Rest) and `NClientBuilder` (Custom).
 Usage example:
 ```C#
