@@ -15,4 +15,4 @@ public Entity[] Get()
     throw new HttpResponseException(HttpStatusCode.BadRequest, new { Error = "Error message." });
 }
 ```
-For information on how to get HTTP status code, see section [Http response](#features-response).
+For information on how to get HTTP status code, see section [Http response](https://github.com/nclient/NClient/wiki/Responses#http-response).
