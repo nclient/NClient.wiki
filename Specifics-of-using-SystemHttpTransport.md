@@ -14,7 +14,7 @@ IMyClient myClient = NClientGallery.Clients.GetRest()
     .UsingSystemHttpTransport(httpClientFactory, httpClientName: "myHttpClient")
     .Build();
 ```
-But perhaps the best option is to use DI extensions  (see [Dependency injection](#features-di) section):
+But perhaps the best option is to use DI extensions  (see [Dependency injection](https://github.com/nclient/NClient/wiki/Dependency-injection) section):
 ```C#
 var serviceProvider = new ServiceCollection()
     .AddHttpClient()
