@@ -52,8 +52,6 @@ or for a specific method:
 public interface IMyClient { [GetMethod, Header("Specific-Method-Header", Value: "value")] Entity[] Get(); }
 ```
 ## Override
-<a name="features-annotation-override" /> 
-
 The interface methods can be overridden in the inheriting interfaces. Although this is not an override in the usual sense, because you can change the return type of the method:
 ```C#
 public interface IMyController { [GetMethod] Task<int> GetAsync([RouteParam] long id); }
