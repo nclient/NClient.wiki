@@ -25,7 +25,7 @@ public interface IMyClient
 IHttpResponseWithError<Entity, Error> response = await myClient.GetAsync(x => x.GetAsync(id: 1));
 Error? error = response.Error;
 ```
-Oviously controller cannot implemetn the interface that returns HTTP response, so the controller should return what it should, and you need to create a client interface, inherit it from the controller interface and override the method by changing the return type to HTTP response (see `OverrideAttribute` in [Annotation](#features-annotation-override) section).
+Oviously controller cannot implemetn the interface that returns HTTP response, so the controller should return what it should, and you need to create a client interface, inherit it from the controller interface and override the method by changing the return type to HTTP response (see `OverrideAttribute` in [Annotation](https://github.com/nclient/NClient/wiki/Annotation#override) section).
 ## Transport response
 There are cases when there is not enough functionality of `IHttpResponse`, then you can return transport responses. If you use `NClient.Providers.Transport.Http.System` transport package, you can do this:
 ```C#
