@@ -1,4 +1,3 @@
-# Cancellation
 To cancel the request, you should pass a cancellation token to the method. The token must be the last parameter and must not have attributes:
 ```C#
 public interface IMyClient
