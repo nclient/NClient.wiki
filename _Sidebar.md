@@ -5,6 +5,7 @@
   - [Routing](Routing)
   - [Asynchronously calls](Asynchronously-calls)
   - [Responses](Responses)
+  - [Cancellation](Cancellation)
   - [Exceptions](Exceptions)
   - [Api protocols](Api-protocols)
   - [Transport](Transport)
