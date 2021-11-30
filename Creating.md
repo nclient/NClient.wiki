@@ -36,8 +36,7 @@ IMyClient myClient = NClientGallery.Clients.GetRest()
 ```
 
 The gallery contains several types of clients:
-- Rest: REST client with System.Text.Json serializer. The request is considered unsuccessful if the response code is not equal to 200.
-The request is considered unsuccessful if the response code is not equal to 200.
+- Rest: REST client with System.Text.Json serializer. The request is considered unsuccessful if the response code is not equal to 2**.
 - Custom: without pre-configuration.
 
 The custom client is a special case because it has no presets, so you will have to fully configure it by yourself:
