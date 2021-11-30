@@ -2,7 +2,8 @@ To cancel the request, you should pass a cancellation token to the method. The t
 ```C#
 public interface IMyClient
 {
-    [GetMethod] Task<Entity> GetAsync(int id, CancellationToken cancellationToken);
+    [GetMethod] 
+    Task<Entity> GetAsync(int id, CancellationToken cancellationToken);
 }
 
 ...
