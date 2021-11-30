@@ -10,7 +10,7 @@ public interface IMyClient
 }
 ...
 
-HttpResponse<Entity> response = await myClient.GetAsync(x => x.GetAsync(id: 1));
+HttpResponse<Entity> response = await myClient.GetAsync(id: 1);
 Entity entity = response.EnsureSuccess().Value;
 ```
 If you want to specify the type of expected error that is returned in body with failed HTTP statuses, then use `IHttpResponseWithError<TValue, TError>` or `IHttpResponseWithError<TError>`:
@@ -22,7 +22,7 @@ public interface IMyClient
 }
 ...
 
-IHttpResponseWithError<Entity, Error> response = await myClient.GetAsync(x => x.GetAsync(id: 1));
+IHttpResponseWithError<Entity, Error> response = await myClient.GetAsync(id: 1);
 Error? error = response.Error;
 ```
 Oviously controller cannot implemetn the interface that returns HTTP response, so the controller should return what it should, and you need to create a client interface, inherit it from the controller interface and override the method by changing the return type to HTTP response (see `OverrideAttribute` in [Annotation](https://github.com/nclient/NClient/wiki/Annotation#override) section).
