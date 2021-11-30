@@ -5,4 +5,4 @@ IMyClient myClient = NClientGallery.Clients.GetRest()
     .WithTimeout(TimeSpan.FromMinutes(1))
     .Build();
 ```
-If you want to set a timeout for a specific request, you need to use a cancellation token (See [cancellation section](https://github.com/nclient/NClient/wiki/Cancellation)).
+If you want to set a timeout for a specific request, you need to use a cancellation token (see [cancellation section](https://github.com/nclient/NClient/wiki/Cancellation)).
