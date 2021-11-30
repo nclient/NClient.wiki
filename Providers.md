@@ -5,15 +5,15 @@ Providers give additional implementations for sending HTTP requests, serializati
 ## NClient.Providers.Api.Rest
 The package [NClient.Providers.Api.Rest](https://www.nuget.org/packages/NClient.Providers.Api.Rest) implements the conversion of an interface method call into a REST request. This package is included in the [NClient](https://www.nuget.org/packages/NClient) package dependencies and is the default provider for REST clients. To use this provider, you need to call the `UsingRestApi` method when building a client.
 
-<a name="providers-http-system" />  
+<a name="providers-system-net-http" />  
 
-## NClient.Providers.Transport.Http.System
-The package [NClient.Providers.Transport.Http.System](https://www.nuget.org/packages/NClient.Providers.Transport.Http.System) implements transport to the endpoint for requests over HTTP using `System.Net.Http`. This package is included in the [NClient](https://www.nuget.org/packages/NClient) package dependencies and is the default provider for the HTTP transport implementation. To use this provider, you need to call the `UsingSystemHttpTransport` method (or its alias `UsingHttpTransport`) when building a client.
+## NClient.Providers.Transport.SystemNetHttp
+The package [NClient.Providers.Transport.SystemNetHttp](https://www.nuget.org/packages/NClient.Providers.Transport.SystemNetHttp) implements transport to the endpoint for requests over HTTP using `System.Net.Http`. This package is included in the [NClient](https://www.nuget.org/packages/NClient) package dependencies and is the default provider for the HTTP transport implementation. To use this provider, you need to call the `UsingSystemNetHttpTransport` method (or its alias `UsingHttpTransport`) when building a client.
 
 <a name="providers-restsharp" />  
 
-## NClient.Providers.Transport.Http.RestSharp
-The package [NClient.Providers.Transport.Http.RestSharp](https://www.nuget.org/packages/NClient.Providers.Transport.Http.RestSharp) implements transport to the endpoint for requests over HTTP using the RestSharp library. This can be useful, for example, to switch from the RestSharp library to NClient - you can return standard RestSharp (IRestResponse) responses from client interface methods. 
+## NClient.Providers.Transport.RestSharp
+The package [NClient.Providers.Transport.RestSharp](https://www.nuget.org/packages/NClient.Providers.Transport.RestSharp) implements transport to the endpoint for requests over HTTP using the RestSharp library. This can be useful, for example, to switch from the RestSharp library to NClient - you can return standard RestSharp (IRestResponse) responses from client interface methods. 
 To use `RestSharp` client instead of the default one, you need to install package and use the `UsingRestSharpTransport` method:
 ```C#
 IMyClient myClient = NClientGallery.Clients.GetRest()
@@ -23,15 +23,15 @@ IMyClient myClient = NClientGallery.Clients.GetRest()
 ```
 Keep in mind that RestSharp uses legacy `HttpWebRequest`, so it won't work in Blazor.
 
-<a name="providers-json-system" />  
+<a name="providers-system-text-json" />  
 
-## NClient.Providers.Serialization.Json.System
-The package [NClient.Providers.Serialization.Json.System](https://www.nuget.org/packages/NClient.Providers.Serialization.Json.System) implements JSON serialization using `System.Text.Json`. This package is included in the [NClient](https://www.nuget.org/packages/NClient) package dependencies and is the default provider for the serialization implementation. To use this provider, you need to call the `UsingSystemJsonSerialization` method (or its alias `UsingJsonSerializer`) when building a client.
+## NClient.Providers.Serialization.SystemTextJson
+The package [NClient.Providers.Serialization.SystemTextJson](https://www.nuget.org/packages/NClient.Providers.Serialization.SystemTextJson) implements JSON serialization using `System.Text.Json`. This package is included in the [NClient](https://www.nuget.org/packages/NClient) package dependencies and is the default provider for the serialization implementation. To use this provider, you need to call the `UsingSystemTextJsonSerialization` method (or its alias `UsingJsonSerializer`) when building a client.
 
-<a name="providers-newtonsoft" />  
+<a name="providers-newtonsoft-json" />  
 
-## NClient.Providers.Serialization.Json.Newtonsoft
-The package [NClient.Providers.Serialization.Json.System](https://www.nuget.org/packages/NClient.Providers.Serialization.Json.System) implements JSON serialization using `Newtonsoft.Json`. This package will be useful if you need deserialization of generics or some Newtonsoft functionality. If you want to use `Newtonsoft.Json` for serialization, you need to install package and use the `UsingNewtonsoftJsonSerialization` method:
+## NClient.Providers.Serialization.NewtonsoftJson
+The package [NClient.Providers.Serialization.NewtonsoftJson](https://www.nuget.org/packages/NClient.Providers.Serialization.NewtonsoftJson) implements JSON serialization using [Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json). This package will be useful if you need deserialization of generics or some Newtonsoft functionality. If you want to use Newtonsoft.Json for serialization, you need to install package and use the `UsingNewtonsoftJsonSerialization` method:
 ```C#
 IMyClient myClient = NClientGallery.Clients.GetRest()
     .For<IMyClient>(host)
@@ -39,14 +39,36 @@ IMyClient myClient = NClientGallery.Clients.GetRest()
     .Build();
 ```
 
-<a name="providers-xml-system" />  
+<a name="providers-system-xml" />  
 
-## NClient.Providers.Serialization.Xml.System
-The package [NClient.Providers.Serialization.Json.System](https://www.nuget.org/packages/NClient.Providers.Serialization.Json.System) implements XML serialization using `System.Xml.Serialization`. If you want to use `System.Xml.Serialization` for serialization, you need to install package and use the `WithSystemXmlSerialization` method:
+## NClient.Providers.Serialization.SystemXml
+The package [NClient.Providers.Serialization.SystemXml](https://www.nuget.org/packages/NClient.Providers.Serialization.SystemXml) implements XML serialization using `System.Xml.Serialization`. If you want to use `System.Xml.Serialization` for serialization, you need to install package and use the `WithSystemXmlSerialization` method:
 ```C#
 IMyClient myClient = NClientGallery.Clients.GetRest()
     .For<IMyClient>(host)
     .WithSystemXmlSerialization()
+    .Build();
+```
+
+<a name="providers-message-pack" />  
+
+## NClient.Providers.Serialization.MessagePack
+The package [NClient.Providers.Serialization.MessagePack](https://www.nuget.org/packages/NClient.Providers.Serialization.MessagePack) implements MessagePack serialization using [MessagePackCSharp](https://github.com/neuecc/MessagePack-CSharp). If you want to use MessagePack for serialization, you need to install package and use the `WithMessagePackSerialization` method:
+```C#
+IMyClient myClient = NClientGallery.Clients.GetRest()
+    .For<IMyClient>(host)
+    .WithMessagePackSerialization()
+    .Build();
+```
+
+<a name="providers-protobuf-net" />  
+
+## NClient.Providers.Serialization.ProtobufNet
+The package [NClient.Providers.Serialization.ProtobufNet](https://www.nuget.org/packages/NClient.Providers.Serialization.ProtobufNet) implements ProtobufNet serialization using [ProtobufNet](https://github.com/protobuf-net/protobuf-net). If you want to use ProtobufNet for serialization, you need to install package and use the `WithProtobufNetSerialization` method:
+```C#
+IMyClient myClient = NClientGallery.Clients.GetRest()
+    .For<IMyClient>(host)
+    .WithProtobufNetSerialization()
     .Build();
 ```
 
