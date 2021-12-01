@@ -5,7 +5,7 @@ Providers give additional implementations for sending HTTP requests, serializati
 ## NClient.Providers.Api.Rest
 The package [NClient.Providers.Api.Rest](https://www.nuget.org/packages/NClient.Providers.Api.Rest) implements the conversion of an interface method call into a REST request. This package is included in the [NClient](https://www.nuget.org/packages/NClient) package dependencies and is the default provider for REST clients. To use this provider, you need to call the `UsingRestApi` method when building a client.
 
-<a name="providers-system-net-http" />  
+<a name="providers_system_net_http" />  
 
 ## NClient.Providers.Transport.SystemNetHttp
 The package [NClient.Providers.Transport.SystemNetHttp](https://www.nuget.org/packages/NClient.Providers.Transport.SystemNetHttp) implements transport to the endpoint for requests over HTTP using `System.Net.Http`. This package is included in the [NClient](https://www.nuget.org/packages/NClient) package dependencies and is the default provider for the HTTP transport implementation. To use this provider, you need to call the `UsingSystemNetHttpTransport` method (or its alias `UsingHttpTransport`) when building a client.
