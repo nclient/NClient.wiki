@@ -16,10 +16,10 @@
   - [Response mapping](Response-mapping)
   - [Handling](Handling)
   - [Logging](Logging)
+- Extensions
+  - [Dependency injection](Dependency-injection)
 - Recipes
   - [Specifics of using SystemHttpTransport](Specifics-of-using-SystemHttpTransport)
   - [Return HTTP status code](Return-HTTP-status-code)
   - [File upload/download](File-upload-download)
-- Extensions
-  - [Dependency injection](Dependency-injection)
 - [Providers](Providers)
