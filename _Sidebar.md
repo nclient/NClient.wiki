@@ -16,7 +16,7 @@
   - [Response mapping](Response-mapping)
   - [Handling](Handling)
   - [Logging](Logging)
-- Tips
+- Recipes
   - [Specifics of using SystemHttpTransport](Specifics-of-using-SystemHttpTransport)
   - [Return HTTP status code](Return-HTTP-status-code)
   - [File upload/download](File-upload-download)
