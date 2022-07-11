@@ -2,6 +2,7 @@
 - Features
   - [Creating](Creating)
   - [Annotation](Annotation)
+  - [Inheritance](Inheritance)
   - [Routing](Routing)
   - [Asynchronously calls](Asynchronously-calls)
   - [Responses](Responses)
