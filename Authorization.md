@@ -11,9 +11,9 @@ internal class MyAccessTokens : IAccessTokens
 {
     public IAccessToken? TryGet(Uri uri)
     {
-        if (uri == firstUri)
+        if (uri.ToString() == "http://localhost:5000")
             return new AccessToken(scheme: "Bearer", token: "<token>");
-        if (uri == secondUri)
+        if (uri.ToString() == "http://localhost:8000")
             return new AccessToken(scheme: "Basic", token: "<token>");
         return null;
     }
