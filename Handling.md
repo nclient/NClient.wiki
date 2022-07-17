@@ -24,3 +24,5 @@ IMyClient client = NClientGallery.Clients.GetRest()
     .WithHandling(new IClientHandler[] { new AuthHandler(configuration) })
     .Build();
 ```
+
+The client can apply handlers in a strictly specified order, for this use `IOrderedClientHandler<TRequest, TResponse>` interface.
