@@ -9,11 +9,14 @@ You can use your implementation of `IAccessTokens` to get a token for a specific
 ```C#
 internal class MyAccessTokens : IAccessTokens
 {
+    private static readonly Uri FirstUri = new Uri("http://localhost:5000");
+    private static readonly Uri SecondUri = new Uri("http://localhost:8000");
+
     public IAccessToken? TryGet(Uri uri)
     {
-        if (uri.ToString() == "http://localhost:5000")
+        if (uri == FirstUri)
             return new AccessToken(scheme: "Bearer", token: "<token>");
-        if (uri.ToString() == "http://localhost:8000")
+        if (uri == SecondUri)
             return new AccessToken(scheme: "Basic", token: "<token>");
         return null;
     }
