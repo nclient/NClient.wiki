@@ -7,3 +7,5 @@ IMyClient client = NClientGallery.Clients.GetRest()
     .WithLogging(logger)
     .Build();
 ```
+
+> ⚠️ NClient uses structured logging, so use a logger that supports structured logging and scopes to get complete information in the logs.
