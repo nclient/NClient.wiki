@@ -8,3 +8,5 @@ IMyClient myClient = NClientGallery.Clients.GetRest()
     .Build();
 ```
 An important point: if the client method returns a transport response, for example, HttpResponseMessage, then validation will be skipped.Use the `WithoutResponseValidation` method to remove the validation of responses in all cases. 
+
+The client can apply validators in a strictly specified order, for this use `IOrderedResponseValidation<TRequest, TResponse>` interface.
