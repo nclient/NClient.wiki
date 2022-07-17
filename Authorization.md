@@ -23,6 +23,7 @@ internal class MyAccessTokens : IAccessTokens
 }
 
 ...
+
 var myAccessTokens = new MyAccessTokens();
 
 var client1 = NClientGallery.Clients.GetRest()
