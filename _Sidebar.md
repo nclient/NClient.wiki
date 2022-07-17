@@ -6,6 +6,7 @@
   - [Routing](Routing)
   - [Asynchronously calls](Asynchronously-calls)
   - [Responses](Responses)
+  - [Authorization](Authorization)
   - [Timeout](Timeout)
   - [Cancellation](Cancellation)
   - [Exceptions](Exceptions)
