@@ -32,7 +32,7 @@ var client2 = NClientGallery.Clients.GetRest()
     .WithTokenAuthorization(myAccessTokens)
     .Build();
 ```
-The token is obtained at every request, so you can update the token in runtime:
+When using `IAccessTokens`, the token is obtained at every request, so you can update the token in runtime:
 ```C#
 internal class MyAccessTokens : IAccessTokens
 {
